@@ -1,68 +1,381 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RojanoLab</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        header {
-            border-bottom: 2px solid #eaeaea;
-            padding-bottom: 20px;
-            margin-bottom: 30px;
-        }
-        h1 { color: #0366d6; margin-bottom: 5px; }
-        .subtitle { color: #666; font-size: 1.2rem; margin-top: 0; }
-        section { margin-bottom: 40px; }
-        h2 { color: #24292e; border-bottom: 1px solid #eaeaea; padding-bottom: 5px; }
-        ul { padding-left: 20px; }
-        footer { margin-top: 60px; font-size: 0.9rem; color: #6a737d; text-align: center; border-top: 1px solid #eaeaea; padding-top: 20px; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RojanoLab | Dr. Fernando Rojano Aguilar · AI/ML for Heat, Mass &amp; Water Transport</title>
+  <meta name="description" content="RojanoLab at West Virginia State University, led by Dr. Fernando Rojano Aguilar focused on Biosystems Engineering">
+  <meta name="keywords" content="Fernando Rojano, RojanoLab, physics-informed machine learning, diffusion models, CFD, agricultural buildings, water quality, Kanawha River, West Virginia State University">
+  <meta property="og:title" content="RojanoLab | Dr. Fernando Rojano Aguilar">
+  <meta property="og:description" content="Physics-informed AI/ML, CFD, and environmental monitoring for biosystems and watersheds.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rojanolab.github.io/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/194303369?s=400&v=4">
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/194303369?s=64&v=4">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Fernando Rojano Aguilar",
+    "jobTitle": "Assistant Research Professor",
+    "affiliation": {"@type": "Organization", "name": "Gus R. Douglass Institute, West Virginia State University"},
+    "email": "mailto:fernando.rojano@wvstateu.edu",
+    "url": "https://rojanolab.github.io/",
+    "sameAs": [
+      "https://scholar.google.com/citations?hl=en&user=hl_fZ6wAAAAJ",
+      "https://www.researchgate.net/profile/Fernando-Rojano",
+      "https://github.com/RojanoLab"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <header>
-        <h1>RojanoLab</h1>
-        <p class="subtitle">Research, Development & Innovation</p>
-    </header>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top">Rojano<span>Lab</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Code</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#funding">Funding</a></li>
+        <li><a href="#service">Mentoring &amp; Service</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <section id="about">
-        <h2>About the Lab</h2>
-        <p>Welcome to RojanoLab. We are committed to build impactful solutions, collaborating on open-source code, and mentoring the next generation of researchers and developers.</p>
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">RojanoLab · West Virginia State University</p>
+          <h1> Heat and Mass Transport in Biosystems Engineering</h1>
+          <p class="lead">
+            Led by <strong>Dr. Fernando Rojano Aguilar</strong>, Assistant Research Professor at the
+            Gus R. Douglass Institute, West Virginia State University. We combine physics-based and data-driven models to understand biosystems.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#publications">View publications</a>
+            <a class="btn btn-ghost" href="https://github.com/RojanoLab" target="_blank" rel="noopener">Explore our code</a>
+          </div>
+          <ul class="profile-links" aria-label="Academic profiles">
+            <li><a href="https://scholar.google.com/citations?hl=en&amp;user=hl_fZ6wAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="https://www.researchgate.net/profile/Fernando-Rojano" target="_blank" rel="noopener">ResearchGate</a></li>
+            <li><a href="https://github.com/RojanoLab" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="mailto:fernando.rojano@wvstateu.edu">Email</a></li>
+          </ul>
+        </div>
+        <figure class="hero-card">
+          <img src="https://avatars.githubusercontent.com/u/194303369?s=400&v=4" alt="RojanoLab logo" width="160" height="160">
+          <figcaption>
+            <strong>Dr. Fernando Rojano Aguilar</strong>
+            <span>Assistant Research Professor</span>
+            <span>Gus R. Douglass Institute &amp; Agricultural and Environmental Research Station</span>
+            <span>West Virginia State University, Institute, WV</span>
+          </figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section id="projects">
-        <h2>Current Projects</h2>
-        <ul>
-            <li><strong>Project One:</strong> PIDM.</li>
-            <li><strong>Project Two:</strong> 3D Thermal Reconstruction.</li>
+    <!-- Impact numbers -->
+    <section class="stats" aria-label="At a glance">
+      <div class="container stats-grid">
+    
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>About</h2>
+          <p>
+            Dr. Rojano's research focuses on heat and mass transfer in biological and environmental phenomena .
+            His work been focused on modeling of biological systems using cutting edge engineering tools from statistical and CFD models including heat and mass transfer. At West Virginia State University I have expanded this
+            foundation to eco-hydrology and water quality applied to the Central Appalachian
+            Region.
+          </p>
+          <p>
+            RojanoLab is focused on engineering solutions through open-source code and working together with 
+            students and collaborators. Main research collaborations have been in the
+            United States, France and Mexico.
+          </p>
+        </div>
+        <div>
+          <h3>Career path</h3>
+          <ol class="timeline">
+            <li><span>2019 – present</span><strong>West Virginia State University</strong> Gus R. Douglass Institute · Assistant Research Professor</li>
+            <li><span>Postdoctoral research</span><strong>Instituto de Ecología, A.C. (INECOL), Mexico</strong> Red de Estudios Moleculares Avanzados</li>
+            <li><span>Research</span><strong>Agrocampus Ouest &amp; INRA, France</strong> EPHor Lab (Angers), SAS Lab (Rennes), Le Magneraud Experimental Station</li>
+            <li><span>Graduate research</span><strong>The University of Arizona</strong> Department of Agricultural and Biosystems Engineering</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section id="research" class="section alt">
+      <div class="container">
+        <h2>Research areas</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🧠</div>
+            <h3>AI/ML</h3>
+            <p>Generative models applied to biological and environmental systems.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🌀</div>
+            <h3>CFD and statistical models applied to agricultural engineering</h3>
+            <p>Heat and mass transfer applied to fluids in agricultural engineering contexts.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🌊</div>
+            <h3>Bio-electrochemical systems</h3>
+            <p>Understanding sediment and water interactions through electrochemical processes.</p>
+ 
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Code -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Open-source projects</h2>
+        <p class="section-lead">Reproducible code accompanying our research, openly available on GitHub.</p>
+        <div class="projects">
+          <article class="project featured">
+            <div class="tag-row"><span class="tag">PyTorch</span><span class="tag">Diffusion models</span><span class="tag">CFD</span></div>
+            <h3>PIDM: Physics-Informed Diffusion Model for agricultural buildings</h3>
+            <p>Reconstructs 2D turbulent velocity fields inside agricultural buildings from sparse guidance,
+              enforcing RANS equations with the k-ε turbulence model. Published in <em>Buildings</em> (2026).</p>
+            <div class="links">
+              <a href="https://github.com/RojanoLab/PIDM_applied_to_ag_buildings" target="_blank" rel="noopener">Code →</a>
+              <a href="https://doi.org/10.3390/buildings16224573" target="_blank" rel="noopener">Paper →</a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="tag-row"><span class="tag">Python</span><span class="tag">Hydrology ML</span></div>
+            <h3>Extreme flood &amp; drought events (HUC 0505)</h3>
+            <p>End-to-end ML workflow combining USGS streamflow observations (2000–2025) to forecast and identify
+              extremes in the Kanawha–New River watershed.</p>
+            <div class="links"><a href="https://github.com/RojanoLab/extreme_flood_and_drought_events_appalachia_huc0505" target="_blank" rel="noopener">Code →</a></div>
+          </article>
+          <article class="project">
+            <div class="tag-row"><span class="tag">YOLO</span><span class="tag">GIS</span></div>
+            <h3>Kudzu detection</h3>
+            <p>Geospatial pipeline using Google Street View images and object detection to monitor invasive
+              kudzu vines in small, dispersed areas. Published in <em>Earth</em> (2025).</p>
+            <div class="links">
+              <a href="https://github.com/RojanoLab/KudzuDetection" target="_blank" rel="noopener">Code →</a>
+              <a href="https://doi.org/10.3390/earth6020040" target="_blank" rel="noopener">Paper →</a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="tag-row"><span class="tag">Web</span><span class="tag">Public outreach</span></div>
+            <h3>Forecast of flash flooding</h3>
+            <p>Interactive web application visualizing flash-flood hazard zones and simulations for the
+              Charleston–Kanawha River corridor, West Virginia.</p>
+            <div class="links">
+              <a href="https://github.com/RojanoLab/Flooding" target="_blank" rel="noopener">Code →</a>
+              <a href="https://flooding.vercel.app" target="_blank" rel="noopener">Live site →</a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="tag-row"><span class="tag">Python</span><span class="tag">PyPI</span><span class="tag">EPA WQX</span></div>
+            <h3>wqxweblib</h3>
+            <p>Python library wrapping the EPA WQX Web API to automate submission of water-quality datasets to the
+              national data warehouse. <code>pip install wqxweblib</code></p>
+            <div class="links"><a href="https://github.com/FlippingBinary/wqxweblib-python" target="_blank" rel="noopener">Code →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section alt">
+      <div class="container">
+        <h2>Publications</h2>
+        <p class="section-lead">
+          Selected work below. For citation metrics see
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=hl_fZ6wAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.
+        </p>
+
+        <h3 class="sub">Selected</h3>
+        <ol class="pubs selected">
+          <li><strong>Rojano, F.</strong>, Closa-Tarres, A., Guevara-Garcia, S., Bournet, P.-E. (2026). Reconstruction of airflows for an agricultural building assisted by a physics-informed diffusion model. <em>Buildings</em>, 16, 4573. <a href="https://doi.org/10.3390/buildings16224573" target="_blank" rel="noopener">doi</a></li>
+          <li>Closa-Tarres, A., <strong>Rojano, F.</strong>, Strager, M.P. (2025). Geospatial data and Google Street View images for monitoring kudzu vines in small and dispersed areas. <em>Earth</em>, 6, 40. <a href="https://doi.org/10.3390/earth6020040" target="_blank" rel="noopener">doi</a></li>
+          <li>Bournet, P.-E., <strong>Rojano, F.</strong> (2022). Advances of computational fluid dynamics (CFD) applications in agricultural building modelling: Research, applications and challenges. <em>Computers and Electronics in Agriculture</em>, 201, 107277. <a href="https://doi.org/10.1016/j.compag.2022.107277" target="_blank" rel="noopener">doi</a></li>
+          <li><strong>Rojano, F.</strong>, Huber, D.H., Ugwuanyi, I.R., Kemajou-Tchamba, A.L., Hass, A. (2022). Rainstorms inducing shifts of river hydrochemistry during a winter season in the Central Appalachian region. <em>Water</em>, 14, 2687. <a href="https://doi.org/10.3390/w14172687" target="_blank" rel="noopener">doi</a></li>
+          <li><strong>Rojano, F.</strong>, Huber, D.H., Ugwuanyi, I.R., Lhilhi Noundou, V., Kemajou-Tchamba, A.L., Chavarria-Palma, J.E. (2020). Net ecosystem production of a river relying on hydrology, hydrodynamics and water quality monitoring stations. <em>Water</em>, 12, 783. <a href="https://doi.org/10.3390/w12030783" target="_blank" rel="noopener">doi</a></li>
+          <li><strong>Rojano, F.</strong>, Bournet, P.-E., Hassouna, M., Robin, P., Kacira, M., Choi, C.Y. (2015). Modelling heat and mass transfer of a broiler house using computational fluid dynamics. <em>Biosystems Engineering</em>. <a href="https://doi.org/10.1016/j.biosystemseng.2015.05.004" target="_blank" rel="noopener">doi</a></li>
+        </ol>
+
+        <details class="all-pubs">
+          <summary>Show all journal articles (24)</summary>
+          <h4>2026</h4>
+          <ul class="pubs">
+            <li><strong>Rojano, F.</strong>, et al. Reconstruction of airflows for an agricultural building assisted by a physics-informed diffusion model. <em>Buildings</em> 16, 4573. <a href="https://doi.org/10.3390/buildings16224573" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2025</h4>
+          <ul class="pubs">
+            <li>Closa-Tarres, A., <strong>Rojano, F.</strong>, Strager, M.P. Geospatial data and Google Street View images for monitoring kudzu vines in small and dispersed areas. <em>Earth</em> 6, 40. <a href="https://doi.org/10.3390/earth6020040" target="_blank" rel="noopener">doi</a></li>
+            <li>Bahena-Ramírez, J., López-Díaz, J.A., García-Mesino, R.L., <strong>Rojano, F.</strong>, Pedram, S., Hernández-Flores, G. Organic agar-based membranes synthesis amended with eggshell to acid mine drainage treatment by bioelectrochemical systems. <em>International Journal of Hydrogen Energy</em> 141, 1339–1348. <a href="https://doi.org/10.1016/j.ijhydene.2025.03.190" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2022</h4>
+          <ul class="pubs">
+            <li>Bournet, P.-E., <strong>Rojano, F.</strong> Advances of CFD applications in agricultural building modelling: Research, applications and challenges. <em>Computers and Electronics in Agriculture</em> 201, 107277. <a href="https://doi.org/10.1016/j.compag.2022.107277" target="_blank" rel="noopener">doi</a></li>
+            <li><strong>Rojano, F.</strong>, Huber, D.H., Ugwuanyi, I.R., Kemajou-Tchamba, A.L., Hass, A. Rainstorms inducing shifts of river hydrochemistry during a winter season in the Central Appalachian region. <em>Water</em> 14, 2687. <a href="https://doi.org/10.3390/w14172687" target="_blank" rel="noopener">doi</a></li>
+            <li>Flores-Velázquez, J., <strong>Rojano, F.</strong>, Aguilar-Rodríguez, C.E., Villagran, E., Villarreal-Guerrero, F. Greenhouse thermal effectiveness to produce tomatoes assessed by a temperature-based index. <em>Agronomy</em> 12, 1158. <a href="https://doi.org/10.3390/agronomy12051158" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2021</h4>
+          <ul class="pubs">
+            <li><strong>Rojano, F.</strong>, Ibarra-Juárez, L.A., Powell, J., Salazar, R., Lira-Noriega, A. Modeling the impact of temperature on the population abundance of the ambrosia beetle <em>Xyleborus affinis</em> under laboratory-reared conditions. <em>Journal of Thermal Biology</em> 103001. <a href="https://doi.org/10.1016/j.jtherbio.2021.103001" target="_blank" rel="noopener">doi</a></li>
+            <li>Aguilar-Rodríguez, C.E., Flores-Velázquez, J., <strong>Rojano, F.</strong>, Flores-Magdaleno, H., Rubiños Panta, E. Simulation of water vapor and near infrared radiation to predict vapor pressure deficit in a greenhouse using CFD. <em>Processes</em> 9, 1587. <a href="https://doi.org/10.3390/pr9091587" target="_blank" rel="noopener">doi</a></li>
+            <li>Ramirez-Nava, J., et al., <strong>Rojano, F.</strong>, Hernández-Flores, G. The implications of membranes used as separators in microbial fuel cells. <em>Membranes</em> 11, 738. <a href="https://doi.org/10.3390/membranes11100738" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2020</h4>
+          <ul class="pubs">
+            <li><strong>Rojano, F.</strong>, Huber, D.H., Ugwuanyi, I.R., Lhilhi Noundou, V., Kemajou-Tchamba, A.L., Chavarria-Palma, J.E. Net ecosystem production of a river relying on hydrology, hydrodynamics and water quality monitoring stations. <em>Water</em> 12, 783. <a href="https://doi.org/10.3390/w12030783" target="_blank" rel="noopener">doi</a></li>
+            <li>Aguilar-Rodriguez, C.E., Flores-Velazquez, J., Ojeda-Bustamante, W., <strong>Rojano, F.</strong>, Iñiguez-Covarrubias, M. Valuation of the energy performance of a greenhouse with an electric heater using numerical simulations. <em>Processes</em> 8, 600. <a href="https://doi.org/10.3390/pr8050600" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2019</h4>
+          <ul class="pubs">
+            <li><strong>Rojano, F.</strong>, Bournet, P.-E., Hassouna, M., Robin, P., Kacira, M., Choi, C.Y. Modelling the impact of air discharges caused by natural ventilation in a poultry house. <em>Biosystems Engineering</em>. <a href="https://doi.org/10.1016/j.biosystemseng.2019.02.001" target="_blank" rel="noopener">doi</a></li>
+            <li><strong>Rojano, F.</strong>, Choi, C.Y., Ortiz, X.A., Collier, R.J. Development of a water pipe network serving as a conductive cooling system applied to dairy farms. <em>Ingeniería Agrícola y Biosistemas</em>. <a href="https://doi.org/10.5154/r.inagbi.2018.06.012" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2018</h4>
+          <ul class="pubs">
+            <li><strong>Rojano, F.</strong>, Bournet, P.-E., Hassouna, M., Robin, P., Kacira, M., Choi, C.Y. Assessment using CFD of the wind direction on the air discharges caused by natural ventilation of a poultry house. <em>Environmental Monitoring and Assessment</em> 190, 724. <a href="https://doi.org/10.1007/s10661-018-7105-5" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2016</h4>
+          <ul class="pubs">
+            <li><strong>Rojano, F.</strong>, Bournet, P.-E., Hassouna, M., Robin, P., Kacira, M., Choi, C.Y. Computational modelling of thermal and humidity gradients for a naturally ventilated poultry house. <em>Biosystems Engineering</em>. <a href="https://doi.org/10.1016/j.biosystemseng.2016.09.012" target="_blank" rel="noopener">doi</a></li>
+            <li>Rojano, A., Salazar, R., Espinosa, T., Domínguez, R., <strong>Rojano, F.</strong> A computational simulation of forced cactus drying. <em>Acta Horticulturae</em> 1120. <a href="https://doi.org/10.17660/ActaHortic.2016.1120.56" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2015</h4>
+          <ul class="pubs">
+            <li><strong>Rojano, F.</strong>, Bournet, P.-E., Hassouna, M., Robin, P., Kacira, M., Choi, C.Y. Modelling heat and mass transfer of a broiler house using computational fluid dynamics. <em>Biosystems Engineering</em>. <a href="https://doi.org/10.1016/j.biosystemseng.2015.05.004" target="_blank" rel="noopener">doi</a></li>
+            <li>Ortiz, X.A., et al. (incl. <strong>Rojano, F.</strong>). Evaluation of conductive cooling of lactating dairy cows under controlled environmental conditions. <em>Journal of Dairy Science</em> 98, 1759–1771. <a href="https://doi.org/10.3168/jds.2014-8583" target="_blank" rel="noopener">doi</a></li>
+            <li>Salazar, R., <strong>Rojano, F.</strong>, Rojano, A. A simulation of the broiler growth rate using artificial neural networks.</li>
+          </ul>
+          <h4>2013 – 2014</h4>
+          <ul class="pubs">
+            <li>Mondaca, M., <strong>Rojano, F.</strong>, Choi, C.Y., Gebremedhin, K.G. (2013). A conjugate heat and mass transfer model to evaluate the efficiency of conductive cooling for dairy cattle. <em>Transactions of the ASABE</em> 56(5). <a href="https://doi.org/10.13031/trans.56.10178" target="_blank" rel="noopener">doi</a></li>
+            <li><strong>Rojano, F.</strong>, Flores-Velázquez, J., Villarreal-Guerrero, F., Rojano, A. (2014). Dynamics of climatic conditions in a greenhouse: Two locations in Mexico. <em>Acta Horticulturae</em> 1037. <a href="https://doi.org/10.17660/ActaHortic.2014.1037.127" target="_blank" rel="noopener">doi</a></li>
+            <li><strong>Rojano, F.</strong>, Flores-Velázquez, J., Villarreal-Guerrero, F., Rojano, A. (2014). Greenhouse air dynamics in foliage. <em>Acta Horticulturae</em> 1037. <a href="https://doi.org/10.17660/ActaHortic.2014.1037.136" target="_blank" rel="noopener">doi</a></li>
+            <li>Rojano, A., Salazar, R., Flores, J., López, I., <strong>Rojano, F.</strong>, et al. (2014). Robustness of dynamical temperature and humidity models in controlled agriculture. <em>Acta Horticulturae</em> 1037. <a href="https://doi.org/10.17660/ActaHortic.2014.1037.77" target="_blank" rel="noopener">doi</a></li>
+          </ul>
+          <h4>2010</h4>
+          <ul class="pubs">
+            <li>Rojano, A., Salazar, R., López, I., <strong>Rojano, F.</strong> An insect flight as non-holonomic system.</li>
+          </ul>
+        </details>
+
+        <details class="all-pubs">
+          <summary>Show book chapters &amp; conference proceedings (8)</summary>
+          <ul class="pubs">
+            <li>Guevara-Garcia, Y.U., Wu, F., Jewel, M.J.A., Hossain, M.M., et al. (2023). Reinforcing a monitoring system of a regulated river using LSTM. <em>Proc. CSCE 2023</em>, IEEE. <a href="https://doi.org/10.1109/CSCE60160.2023.00038" target="_blank" rel="noopener">doi</a></li>
+            <li><strong>Rojano, F.</strong>, Huber, D.H., Ugwuanyi, I.R., Noundou, V.L., Kemajou-Tchamba, A.L., Chavarria-Palma, J.E. (2020). Insights from river metabolism assisted by hydrodynamics and a high frequency monitoring system of water quality for Kanawha River, West Virginia. <em>River Flow 2020</em>, CRC Press, 106–115. <a href="https://doi.org/10.1201/b22619" target="_blank" rel="noopener">doi</a></li>
+            <li><strong>Rojano, F.</strong>, et al. (2018). Application of a modified McKendrick–von Foerster equation to predict beetle population dynamics (<em>Xyleborus affinis</em>). <em>AgEng 2018</em>, Wageningen.</li>
+            <li><strong>Rojano, F.</strong>, Barrera-Méndez, F., Luna-Velasco, M.A., Rojano, A. (2018). Delivery rates during retention and transport of encapsulated fertilisers in porous medium. <em>AgEng 2018</em>, Wageningen.</li>
+            <li><strong>Rojano, F.</strong>, Rojano, A., Ojeda, W., Mercado, R., Iñiguez, M., Espinosa, T. (2015). Numerical and simplified analytical solutions for typical spillways. Springer. <a href="https://doi.org/10.1007/978-3-319-11487-3_35" target="_blank" rel="noopener">doi</a></li>
+            <li><strong>Rojano, F.</strong>, Bournet, P.-E., Robin, P., Hassouna, M., et al. (2014). Test of two different schemes through CFD to include heat and mass transfer induced by animals inside a broiler house. <em>AgEng 2014</em>, Zurich.</li>
+            <li><strong>Rojano, F.</strong>, et al. (2011). Feasibility of a dual cooling system. <em>ASABE Annual International Meeting</em>.</li>
+            <li>Andrade, M.A., <strong>Rojano, F.</strong>, Romero-Gomez, P., Choi, C.Y. (2010). Integrated water quality modeling of water distribution systems. <em>WDSA 2010</em>, Tucson, AZ.</li>
+          </ul>
+        </details>
+
+        <h3 class="sub">Recent conference presentations</h3>
+        <ul class="pubs compact">
+          <li><strong>Rojano, F.</strong>, Guevara-Garcia, S. (2026). Data-driven thermal boundary conditions in agriculture: A machine learning approach. <em>CIGR–EurAgEng World Congress</em>, Torino, Italy.</li>
+          <li>Hass, A., Banda, G., DeMatt, M., Cantrell, R., <strong>Rojano, F.</strong> (2025). Runoff effect on stream water quality at reclaimed mine sites in a mixed hardwood forest watershed. <em>AGU Fall Meeting</em>.</li>
+          <li><strong>Rojano, F.</strong>, Hodges, E., Cantrell, R., et al. (2024). Exploration of quarry fines as potential source for rare earth and critical elements. <em>AGU Fall Meeting</em>.</li>
+          <li><strong>Rojano, F.</strong>, Martinez-Ramirez, G., Huber, D.H., Guerrero-Toledo, F.M., Hass, A. (2023). Fluxes of CO<sub>2</sub> and CH<sub>4</sub> of deposited sediments in a regulated river. <em>AGU Fall Meeting</em>.</li>
         </ul>
+      </div>
     </section>
 
-    <section id="contact">
-        <h2>Contact & Collaboration</h2>
-        <p>Interested in collaborating? Check out our repositories here on GitHub or reach out to fernando.rojano@wvstateu.edu.</p>
-        <p>Research theme: AI/ML applied to heat and mass transfer in biosystems </p>
-        <ul>
-            <li>
-                <strong>Google Scholar:</strong> 
-                <a href="https://scholar.google.com/citations?hl=en&user=hl_fZ6wAAAAJ" target="_blank" rel="noopener noreferrer">Fernando Rojano on Google Scholar</a>
-            </li>
-            <li>
-                <strong>ResearchGate:</strong> 
-                <a href="https://www.researchgate.net/profile/Fernando-Rojano" target="_blank" rel="noopener noreferrer">Fernando Rojano on ResearchGate</a>
+    <!-- Funding -->
+    <section id="funding" class="section">
+      <div class="container">
+        <h2>Funding</h2>
+        <p class="section-lead">Research supported by the USDA National Institute of Food and Agriculture (NIFA) and National Science Foundation (NSF).</p>
+      </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 RojanoLab. Powered by GitHub Pages.</p>
-    </footer>
+    <!-- Mentoring & Service -->
+    <section id="service" class="section alt">
+      <div class="container">
+        <h2>Mentoring &amp; service</h2>
+        <div class="cards three">
+          <article class="card">
+            <h3>Editorial roles</h3>
+            <ul class="plain">
+              <li><strong>Associate Editor</strong>, <em>Revista Internacional de Contaminación Ambiental</em> (2025 – present)</li>
+              <li><strong>Guest Editor</strong>, <em>Land</em> (MDPI) Special Issue: “Landscape Connectivity and Fragmentation for Biodiversity Conservation under Global Change: Emerging Geospatial and AI-Driven Approaches”</li>
+              <li><strong>Editor</strong>, <em>Earth Science Frontiers</em></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Graduate committees</h3>
+            <ul class="plain">
+              <li>6 Master students</li>
+              <li>1 Doctoral student</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Invited talks</h3>
+            <ul class="plain">
+              <li>Keynote speaker, 3rd Symposium on Environment and Bioenergy (SAB-2024), ABIAER &amp; Tecnológico de Boca del Río, Mexico (2024)</li>
+              <li>Invited speaker, PRONACES, Mexico (2022)</li>
+              <li>Invited talk on environmental modeling, Mexico (2021)</li>
+            </ul>
+          </article>
+        </div>
+        <div class="cards two">
+          
+        </div>
+      </div>
+    </section>
 
+    <!-- Join / Contact -->
+    <section id="contact" class="section contact">
+      <div class="container two-col">
+        <div>
+          <h2>Join or collaborate</h2>
+          <p>
+            We welcome students, postdocs, and collaborators interested in modeling biosystems using physics-based and data-driven approaches such as CFD, ML, and geospatial AI. Prospective students are encouraged to send a short
+            statement of interests and a CV.
+          </p>
+        </div>
+        <address class="contact-card">
+          <strong>Dr. Fernando Rojano Aguilar</strong>
+          Gus R. Douglass Institute<br>
+          West Virginia State University<br>
+          Institute, WV 25112, USA<br>
+          <a href="mailto:fernando.rojano@wvstateu.edu">fernando.rojano@wvstateu.edu</a>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> RojanoLab · West Virginia State University</p>
+      <p>
+        <a href="https://github.com/RojanoLab" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=hl_fZ6wAAAAJ" target="_blank" rel="noopener">Google Scholar</a> ·
+        <a href="https://www.researchgate.net/profile/Fernando-Rojano" target="_blank" rel="noopener">ResearchGate</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
